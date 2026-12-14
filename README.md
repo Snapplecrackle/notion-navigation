@@ -4,6 +4,8 @@
 ## Description
 Notion-navigation is a simple plugin that displays headings and their hierarchy within a card in the top right corner of the document viewer, just like in Notion.Hover over the heading structure in the top right corner to expand the card. Then click on the heading you want to navigate to.
 *The card automatically adapts to your existing obsidian theme.*
+<br>
+Open source under MIT license
 
 ## Preview
 ### With Cupertino theme
