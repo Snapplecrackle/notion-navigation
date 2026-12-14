@@ -1,0 +1,82 @@
+.markdown-source-view, .markdown-reading-view { position: relative; }
+.workspace-leaf-content[data-type="markdown"] .view-content { position: relative; }
+
+.notion-navigation {
+  position: absolute;
+  top: 48px;
+  right: 12px;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.notion-navigation.is-hidden { display: none; }
+
+.notion-navigation-bars {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 8px 4px;
+  max-height: 60vh;
+  overflow: hidden;
+}
+.notion-navigation-bar {
+  height: 2px;
+  border-radius: 2px;
+  background: var(--text-faint);
+  opacity: 0.6;
+}
+.notion-navigation-bar.is-active { background: var(--text-normal); opacity: 1; }
+
+.notion-navigation-panel {
+  /* Same look as Obsidian notices (the git plugin's top-right popups) */
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 240px;
+  max-height: 60vh;
+  overflow-y: auto;
+  padding: 8px;
+  background-color: var(--background-modifier-message);
+  backdrop-filter: var(--blur-s);
+  color: var(--text-normal);
+  border: none;
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-s);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(6px);
+  transition: opacity 120ms ease, transform 120ms ease, visibility 120ms;
+}
+.notion-navigation:hover .notion-navigation-panel {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.notion-navigation-item {
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.notion-navigation-item:hover { background: var(--background-modifier-hover); color: var(--text-normal); }
+.notion-navigation-item.is-active { color: var(--text-accent); }
+
+/* Only when the note has several heading levels:
+   main headings bigger and bolder, subheadings smaller and fainter. */
+.notion-navigation.is-mixed .notion-navigation-item.depth-0 {
+  font-size: var(--font-ui-medium);
+  font-weight: 600;
+  color: var(--text-normal);
+}
+.notion-navigation.is-mixed .notion-navigation-item.depth-0:not(:first-child) { margin-top: 4px; }
+.notion-navigation.is-mixed .notion-navigation-item.depth-1 { font-size: var(--font-ui-small); color: var(--text-muted); }
+.notion-navigation.is-mixed .notion-navigation-item.depth-2,
+.notion-navigation.is-mixed .notion-navigation-item.depth-3 { font-size: var(--font-ui-smaller); color: var(--text-faint); }
+.notion-navigation .notion-navigation-item.is-active { color: var(--text-accent); }

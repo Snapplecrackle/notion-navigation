@@ -1,0 +1,9 @@
+{
+  "id": "notion-navigation",
+  "name": "Notion Navigation",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Notion-style heading selector in the top right corner of notes.",
+  "author": "elbirko",
+  "isDesktopOnly": false
+}
