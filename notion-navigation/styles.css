@@ -29,7 +29,11 @@
 }
 .notion-navigation-bar.is-active { background: var(--text-normal); opacity: 1; }
 
-/*Making the bars disappear on hover*/
+/* Hide all bars while the panel is open */
+.notion-navigation-bars { transition: opacity 120ms ease; }
+.notion-navigation:hover .notion-navigation-bars {
+  opacity: 0;
+}
 .notion-navigation-panel {
   /* Same look as Obsidian notices */
   position: absolute;
