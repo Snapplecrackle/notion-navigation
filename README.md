@@ -1,2 +1,21 @@
-# notion-navigation
-Simple heading based navigation inside document viewer, just like in Notion. 
+# Notion-navigation
+**Make navigating your markdown files in Obsidian as easy as it should be.**
+
+## Description
+Notion-navigation is a simple plugin that displays headings and their hierarchy within a card in the top right corner of the document viewer, just like in Notion.Hover over the heading structure in the top right corner to expand the card. Then click on the heading you want to navigate to.
+*The card automatically adapts to your existing obsidian theme.*
+
+## Preview
+### With Cupertino theme
+<img src="img/closed.png" alt="Closed view" width="100%"/>
+<img src="img/expanded.png" alt="Expanded view" height="100%"/>
+
+### With Minimal theme
+<img src="img/closed-minimal.png" alt="Closed view" width="100%"/>
+<img src="img/expanded-minimal.png" alt="Expanded view" height="100%"/>
+
+
+
+## Installation
+Move the `notion-navigation`folder into the Obsidian plugin folder in `/obsidian/.obsidian/plugins`, then restart obsidian and enable the plugin in settings/community plugins.
+

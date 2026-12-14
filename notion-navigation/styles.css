@@ -29,8 +29,9 @@
 }
 .notion-navigation-bar.is-active { background: var(--text-normal); opacity: 1; }
 
+/*Making the bars disappear on hover*/
 .notion-navigation-panel {
-  /* Same look as Obsidian notices (the git plugin's top-right popups) */
+  /* Same look as Obsidian notices */
   position: absolute;
   top: 0;
   right: 0;
