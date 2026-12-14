@@ -18,6 +18,6 @@ Open source under MIT license
 
 
 
-## Installation
-Move the `notion-navigation`folder into the Obsidian plugin folder in `/obsidian/.obsidian/plugins`, then restart obsidian and enable the plugin in settings/community plugins.
+## Manual installation
+Make a `notion-navigation`folder in the Obsidian plugin folder at `/obsidian/.obsidian/plugins`, move `main.js`, `manifest.json`and `styles.css` into the folder,then restart obsidian and enable the plugin in settings/community plugins.
 
